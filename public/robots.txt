@@ -3,4 +3,6 @@ Allow: /
 Disallow: /portal
 Disallow: /billing
 Disallow: /checkout
+Disallow: /security-check/run
+Disallow: /security-check/report
 Sitemap: https://www.plainwarden.com/sitemap.xml
