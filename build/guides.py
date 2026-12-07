@@ -153,7 +153,7 @@ G.append(('efin-monitoring', 'Watch your EFIN during filing season',
 
 G.append(('tabletop', 'Walk through your breach checklist',
  'Spend an hour once a year talking through a realistic incident using your plan, and fix what you find.',
- 'The first hours of an incident are stressful. A practice run shows whether your contact list, steps and responsibilities actually work. The FTC Safeguards Rule requires a written incident response plan.',
+ 'The first hours of an incident are stressful. A practice run shows whether your contact list, steps and responsibilities actually work. The FTC Safeguards Rule requires a written incident response plan for firms with information on 5,000 or more consumers, and the IRS recommends a data theft response plan for every practice.',
  ['Gather the Coordinator, the backup and anyone with a role in the plan. Allow about an hour.',
   'Pick a scenario: a stolen laptop, a staff email account taken over, ransomware, or the IRS telling you fraudulent returns were filed under your EFIN.',
   'Walk through the incident response steps in your plan in order. Who notices? Who is called? What gets shut off? Who contacts the IRS Stakeholder Liaison, your insurer and affected clients?',

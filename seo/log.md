@@ -2,6 +2,19 @@
 
 Newest first. One entry per run: date, Search Console highlights (clicks, impressions, top queries, new pages indexed), what was proposed (PR link), what's next.
 
+## 2026-12-07 — weekly run (first run of December)
+- Search Console: not reachable (no browser tools on this scheduled cloud run), so no clicks, impressions or indexing data. Worked from the backlog.
+- Open PRs: none. Last SEO PR #14 (WISP template article) was merged 2026-11-30, so new work went ahead. No run is logged for 2026-11-30.
+- New article: Tax practice data breach: what to do in the first 48 hours (`/learn/tax-practice-data-breach-first-48-hours.html`). Target query: "tax preparer data breach what to do" / "tax practice data breach" / "irs stakeholder liaison data breach".
+- Sources checked today: IRS "Data breach and tax professionals" (reviewed Dec. 2, 2026), IRS "Data theft information for tax professionals" (reviewed Nov. 30, 2026), Tax Tips 2023-106 and 2026-49, 16 CFR 314.2, 314.4(h) and (j), 314.6, FTC "Data Breach Response: A Guide for Business". The "48 hours" is a practical frame, not a legal deadline; the article says so implicitly by citing only the IRS "speed is critical" and the FTC 30-day rule.
+- Monthly refresh: FTC Safeguards article. Risk-assessment item now says every firm assesses risks and only the written criteria are excepted (closes that backlog item); incident response plan and yearly report marked as excepted under 5,000; breach section adds the discovery rule, the access-presumption and that 314.6 doesn't cover the FTC notice; meta description cut to 144 characters (was 165). Links added to the new article and the template article.
+- Accuracy fix: the tabletop guide said the rule "requires a written incident response plan" for everyone; now says 5,000 or more consumers, and that the IRS recommends a data theft response plan for every practice.
+- Internal links: check_seo.py found no broken links. New article gets inbound links from the FTC and Pub 5708 articles; links out to the FTC, Pub 5708 articles and the two-step login, sign-in alerts, EFIN, encryption, backups and tabletop guides.
+- Outreach draft: `seo/outreach/2026-12-podcast-filing-season-security.md` (the owner sends).
+- Backlog: marked the template article done (#14).
+- Checks: build OK, check_seo.py PASS (34 pages / 29 sitemap URLs), canonical and JSON-LD present, sitemap entry present, no horizontal scroll at 390px on the new article, FTC article and tabletop guide.
+- Next: "Section 7216 consent for tax preparers". Read Search Console first if reachable.
+
 ## 2026-11-23 — weekly run
 - Search Console: not reachable (no browser tools on this scheduled cloud run), so no clicks, impressions or indexing data. Worked from the backlog.
 - Open PRs: #13 (partner program) is not an SEO PR; last SEO PR #9 was merged, so new work went ahead. Not the first run of the month, so no monthly refresh or outreach draft.
