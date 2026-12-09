@@ -10,6 +10,13 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "DENY"
 
+# Anonymous page events from the key pages (build/track.py), saved by n8n in plainwarden_site_events.
+[[redirects]]
+  from = "/e"
+  to = "https://jg074071.app.n8n.cloud/webhook/plainwarden-site-event"
+  status = 200
+  force = true
+
 # Customer-facing app links on plainwarden.com, served by n8n behind the scenes (proxy, status 200).
 # Query strings (?t=, ?k=, ?sid=) pass through to n8n unchanged.
 [[redirects]]
