@@ -107,7 +107,7 @@ exec(open(os.path.join(HERE,'landing.py')).read())
 exec(open(os.path.join(HERE,'partners.py')).read())
 exec(open(os.path.join(HERE,'kits.py')).read())
 exec(open(os.path.join(HERE,'security_check.py')).read())
-open(OUT+'/robots.txt','w').write('User-agent: *\nAllow: /\nDisallow: /portal\nDisallow: /billing\nDisallow: /checkout\nDisallow: /security-check/run\nDisallow: /security-check/report\nSitemap: https://www.plainwarden.com/sitemap.xml\n')
+open(OUT+'/robots.txt','w').write('User-agent: *\nAllow: /\nDisallow: /portal\nDisallow: /billing\nDisallow: /checkout\nDisallow: /p/\nDisallow: /sample-plan/request\nDisallow: /security-check/run\nDisallow: /security-check/report\nSitemap: https://www.plainwarden.com/sitemap.xml\n')
 URLS=['', 'guides/', 'sample-plan', 'learn/', 'partners', 'kits']+KIT_PAGES+['security-check']+['guides/'+x for x in GUIDE_SLUGS]+['learn/'+x for x in ARTICLE_SLUGS]
 open(OUT+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://www.plainwarden.com/'+u+'</loc></url>' for u in URLS)+'</urlset>\n')
 print(os.listdir(OUT))
