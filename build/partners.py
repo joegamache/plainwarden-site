@@ -21,6 +21,7 @@ partners_body = (
   '<li>Tax software consultants, trainers and continuing education providers.</li>'
   '<li>Bloggers, newsletter writers and creators who cover tax practice management.</li>'
   '<li>Bookkeepers, accountants and practice coaches with small-firm clients.</li></ul>'
+  '<p>IT providers: you can also run our <a href="kits.html">Ransomware Friday tabletop exercise</a> for your clients under a multi-client license.</p>'
   '<h2>Partner rules</h2><ul>'
   '<li>Say clearly that you earn a commission whenever you recommend PlainWarden.</li>'
   '<li>Describe PlainWarden accurately: it builds a written security plan from a firm\'s own answers. Don\'t say it makes a firm "compliant" or "certified", or that the IRS requires PlainWarden.</li>'
