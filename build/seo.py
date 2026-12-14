@@ -52,12 +52,23 @@ for root, _, files in os.walk(OUT):
                  '<meta property="og:title" content="%s">' % _h.escape(title),
                  '<meta property="og:description" content="%s">' % _h.escape(desc),
                  '<meta property="og:url" content="%s">' % url,
-                 '<meta property="og:image" content="%s">' % OG_IMG,
-                 '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">',
-                 '<meta property="og:image:alt" content="PlainWarden: a written security plan built for your tax practice">',
+                 '<meta property="og:image" content="%s">' % ((BASE + KIT_LD[rel]['image']) if rel in KIT_LD else OG_IMG),
+                 ('<meta property="og:image:width" content="1200"><meta property="og:image:height" content="900">' if rel in KIT_LD else
+                  '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'),
+                 '<meta property="og:image:alt" content="%s">' % (_h.escape('Cover of the ' + KIT_LD[rel]['name']) if rel in KIT_LD else 'PlainWarden: a written security plan built for your tax practice'),
                  '<meta name="twitter:card" content="summary_large_image">']
         graph = [ORG] if not noindex else []
         if not noindex:
+            if rel in KIT_LD:
+                k = KIT_LD[rel]
+                graph.append({'@type': 'Product', 'name': k['name'], 'description': k['description'], 'image': BASE + k['image'],
+                              'brand': {'@type': 'Brand', 'name': 'PlainWarden'}, 'url': url, 'offers': k['offers']})
+                fq = faq_ld(s)
+                if fq: graph.append(fq)
+                graph.append({'@type': 'BreadcrumbList', 'itemListElement': [
+                    {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': BASE},
+                    {'@type': 'ListItem', 'position': 2, 'name': 'Security kits', 'item': BASE + 'kits'},
+                    {'@type': 'ListItem', 'position': 3, 'name': k['name'], 'item': url}]})
             if rel == 'index.html':
                 graph += [{'@type': 'WebSite', 'name': 'PlainWarden', 'url': BASE, 'publisher': {'@id': BASE + '#org'}}]
                 fq = faq_ld(s)
