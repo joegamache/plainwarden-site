@@ -7,8 +7,8 @@ Pick the highest item not yet done. Mark items `[x]` with the PR link when merge
 - [x] PTIN renewal and the WISP question: what preparers are confirming (start from Form W-12, Rev. October 2026, line 11) (#4)
 - [x] Do I need a WISP if I work from home? (solo and home-office preparers) (#9)
 - [x] WISP template vs. a plan built from your answers: what auditors and insurers look for (#14)
-- [ ] What to do if your tax practice has a data breach: first 48 hours (IRS Stakeholder Liaison, FTC 500-consumer notice, state notice) (PR open 2026-12-07)
-- [ ] Section 7216 consent for tax preparers: when you need it and what it must say (overview; refer to adviser)
+- [x] What to do if your tax practice has a data breach: first 48 hours (IRS Stakeholder Liaison, FTC 500-consumer notice, state notice) (#18)
+- [ ] Section 7216 consent for tax preparers: when you need it and what it must say (overview; refer to adviser) (PR open 2026-12-14)
 - [ ] Multi-factor authentication for tax software: why the IRS and FTC require it
 - [ ] Security training for tax office staff: what to cover each year
 - [ ] Vendor oversight for small tax firms: reviewing your tax software, email and IT providers
@@ -23,7 +23,7 @@ Pick the highest item not yet done. Mark items `[x]` with the PR link when merge
 ## Technical / site
 - [ ] Free "WISP readiness check" (5-minute self-assessment, scores the firm, links to start a plan) — propose design to the owner first. Note: the owner shipped a free email/website security check (/security-check, #16, #17); a WISP self-assessment would be separate.
 - [ ] Glossary page (WISP, Qualified Individual, PTIN, EFIN, GLBA, Safeguards Rule, §7216)
-- [ ] FTC Safeguards article: add that §314.6 excepts only the written part of the risk assessment, so firms under 5,000 consumers still assess risks under §314.4(b). Evidence: 16 CFR 314.4(b), 314.6; already clarified in "Do tax preparers need a WISP?" (2026-11-02). (Done in the 2026-12-07 monthly refresh; PR open)
+- [x] FTC Safeguards article: add that §314.6 excepts only the written part of the risk assessment, so firms under 5,000 consumers still assess risks under §314.4(b). Evidence: 16 CFR 314.4(b), 314.6; already clarified in "Do tax preparers need a WISP?" (2026-11-02). (Done in the 2026-12-07 monthly refresh, #18)
 - [ ] Guides: JSON-LD `dateModified` is still fixed at 2026-10-31. Give guides a real reviewed date when one is next refreshed. Evidence: `build/seo.py`.
 
 ## Outreach (drafts only; the owner sends)
