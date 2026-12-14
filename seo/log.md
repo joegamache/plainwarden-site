@@ -2,6 +2,17 @@
 
 Newest first. One entry per run: date, Search Console highlights (clicks, impressions, top queries, new pages indexed), what was proposed (PR link), what's next.
 
+## 2026-12-14 — weekly run
+- Search Console: not reachable (no browser tools on this scheduled cloud run), so no clicks, impressions or indexing data. Worked from the backlog.
+- Open PRs: none. Last SEO PR #18 (data breach article + FTC refresh) was merged 2026-12-07, so new work went ahead. #20 and #21 (kits pages) are not SEO-agent PRs. Not the first run of the month, so no monthly refresh or outreach draft.
+- New article: Section 7216 consent for tax preparers: when you need it (`/learn/section-7216-consent-for-tax-preparers.html`). Target query: "section 7216 consent" / "7216 consent form requirements" / "tax preparer client consent disclose".
+- Scope kept to an overview: who's covered, common no-consent exceptions (301.7216-2(c), (d), (h), (k), (m), (n)), common consent situations, consent mechanics (301.7216-3), Form 1040 format (Rev. Proc. 2013-14) and penalties (7216, 6713). Every section points to the adviser; no sample consent wording is reproduced, and the article tells readers to use the Rev. Proc. 2013-14 statements word for word.
+- Sources checked today: 26 U.S.C. 7216 and 6713, Treas. Reg. 301.7216-1, -2 and -3 (Cornell LII text), Rev. Proc. 2013-14 (IRB 2013-3 on irs.gov). The IRS Section 7216 FAQ page is marked historical and no longer updated (reviewed June 28, 2026), so the article cites the statute and regulations instead.
+- Internal links: inbound from the WISP checklist (its §7216 item). Outbound to the Safeguards Rule and checklist articles and the section-7216, vendor security, retention and AI tools guides.
+- Backlog: marked the data breach article and the FTC risk-assessment item done (#18).
+- Checks: build OK, check_seo.py PASS (40 pages / 35 sitemap URLs), canonical and JSON-LD present, sitemap entry present, no horizontal scroll at 390px on the new article and the checklist.
+- Next: "Multi-factor authentication for tax software". First run of January: monthly refresh and outreach draft (IT providers serving CPA firms). Read Search Console first if reachable.
+
 ## 2026-12-07 — weekly run (first run of December)
 - Search Console: not reachable (no browser tools on this scheduled cloud run), so no clicks, impressions or indexing data. Worked from the backlog.
 - Open PRs: none. Last SEO PR #14 (WISP template article) was merged 2026-11-30, so new work went ahead. No run is logged for 2026-11-30.
