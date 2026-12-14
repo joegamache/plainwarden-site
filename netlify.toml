@@ -35,6 +35,18 @@
   from = "/checkout"
   to = "https://jg074071.app.n8n.cloud/webhook/plainwarden-checkout"
   status = 200
+# Sample plan: the email form on /sample-plan posts here; the old public PDF URL now goes to the page.
+[[redirects]]
+  from = "/sample-plan/request"
+  to = "https://jg074071.app.n8n.cloud/webhook/plainwarden-sample-request"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/sample-plan.pdf"
+  to = "/sample-plan"
+  status = 301
+  force = true
+
 # Free security check: the form on /security-check posts here, and results emails link to /security-check/report?c=
 [[redirects]]
   from = "/security-check/run"
@@ -58,6 +70,11 @@
   for = "/checkout"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/p/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 [[headers]]
   for = "/security-check/report"
   [headers.values]
