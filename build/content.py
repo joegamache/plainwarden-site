@@ -67,7 +67,9 @@ sample_js = ("<script>(function(){var f=document.getElementById('pw-sample');if(
   "email:f.email.value,website:f.website.value,page:'sample-plan',utm_source:a.utm_source||'',ref:a.ref||''})})"
   ".then(function(r){return r.json().catch(function(){return{};});})"
   ".then(function(j){m.textContent=j.message||'We couldn\\u2019t send it. Please try again in a moment.';"
-  "m.className=j.ok?'msg ok':'msg err';if(j.ok){f.reset();}})"
+  "m.className=j.ok?'msg ok':'msg err';if(j.ok){f.reset();"
+  "if(j.url&&j.url.indexOf('https://www.plainwarden.com/')===0){var a=document.createElement('a');a.href=j.url;a.className='cta';"
+  "a.textContent='Open the full sample plan (PDF)';a.target='_blank';a.rel='noopener';m.appendChild(document.createElement('br'));m.appendChild(a);}}})"
   ".catch(function(){m.textContent='We couldn\\u2019t send it. Please try again in a moment.';m.className='msg err';})"
   ".then(function(){b.disabled=false;});});})();</script>")
 _spp = OUT + '/sample-plan.html'
