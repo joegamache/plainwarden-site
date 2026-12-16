@@ -2,6 +2,16 @@
 
 Newest first. One entry per run: date, Search Console highlights (clicks, impressions, top queries, new pages indexed), what was proposed (PR link), what's next.
 
+## 2026-12-16 — owner-requested changes (not a scheduled run)
+- Requested by the owner from the Search Console snapshot in the project doc "plainwarden-seo-priorities" (read 2026-12-16, data through 2026-12-14). This run itself still couldn't open Search Console.
+- Rework: "Do tax preparers need a written security plan?" → "Do tax preparers need a WISP (data security plan)?" New title, description and intro use both terms; new short section explains that WISP, data security plan and information security program are the same document; H2s now say WISP and data security plan. The anchor text in all 15 guides' related links now reads "Do tax preparers need a WISP?". Target query: "data security plan for tax preparers" / "wisp for tax preparers".
+- New article: IRS Publication 4557 explained, and how it differs from 5708 (`/learn/irs-publication-4557-explained.html`). Target query: "irs publication 4557" / "pub 4557" / "publication 4557 vs 5708".
+- Sources checked today: Pub 4557 (Rev. 6-2024, on IRS.gov in December 2026), IRS Tax Tip 2024-93 ("Tax professional tips for creating a data security plan", archival), 16 CFR 314.3 (eCFR). Pub 5708 and Form W-12 line 11 facts reuse the Nov 2 and Nov 9 checks.
+- Internal links: new article linked from the Pub 5708, FTC Safeguards and "Do tax preparers need a WISP?" articles. Links out to the 5708, PTIN, data breach and FTC articles and six guides.
+- Broker wire fraud article: held until a newer snapshot shows broker queries again (added to backlog).
+- Backlog: marked Section 7216 done (#22).
+- Checks: build OK, check_seo.py PASS (41 pages / 36 sitemap URLs), canonical and JSON-LD present, sitemap entry present, no horizontal scroll at 390px on both articles, the Learn index and a guide.
+
 ## 2026-12-14 — weekly run
 - Search Console: not reachable (no browser tools on this scheduled cloud run), so no clicks, impressions or indexing data. Worked from the backlog.
 - Open PRs: none. Last SEO PR #18 (data breach article + FTC refresh) was merged 2026-12-07, so new work went ahead. #20 and #21 (kits pages) are not SEO-agent PRs. Not the first run of the month, so no monthly refresh or outreach draft.

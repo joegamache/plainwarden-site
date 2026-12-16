@@ -8,13 +8,18 @@ Pick the highest item not yet done. Mark items `[x]` with the PR link when merge
 - [x] Do I need a WISP if I work from home? (solo and home-office preparers) (#9)
 - [x] WISP template vs. a plan built from your answers: what auditors and insurers look for (#14)
 - [x] What to do if your tax practice has a data breach: first 48 hours (IRS Stakeholder Liaison, FTC 500-consumer notice, state notice) (#18)
-- [ ] Section 7216 consent for tax preparers: when you need it and what it must say (overview; refer to adviser) (PR open 2026-12-14)
+- [x] Section 7216 consent for tax preparers: when you need it and what it must say (overview; refer to adviser) (#22)
 - [ ] Multi-factor authentication for tax software: why the IRS and FTC require it
 - [ ] Security training for tax office staff: what to cover each year
 - [ ] Vendor oversight for small tax firms: reviewing your tax software, email and IT providers
 - [ ] Record retention for tax preparers: how long to keep returns, workpapers and Form 8879
 - [ ] Using AI tools in a tax practice without exposing client data
 - [ ] FTC Safeguards Rule: the fewer-than-5,000-consumers exemption explained
+- [ ] IRS Publication 4557 explained, and how it differs from 5708. Evidence: three 4557 queries, 20 impressions at positions 79–86, no page covered it (Search Console snapshot 2026-12-16). (PR open 2026-12-16)
+- [ ] Broker wire fraud policy: what a small brokerage's written policy should include, linking to /real-estate-cybersecurity-policy. Do only if a newer snapshot still shows broker queries (Dec 14: "wire fraud" broker, 5 impressions, position 9.4). Owner request 2026-12-16.
+
+## Existing pages to rework
+- [ ] "Do tax preparers need a WISP?": add "WISP" and "data security plan" to title, H1 and intro. Evidence: most-shown page (255 impressions) at position ~73; top query "data security plan for tax preparers" (54 impressions, position 82). (PR open 2026-12-16)
 
 ## Guides (`/guides/`) to deepen
 - [ ] Add "common mistakes" sections to the top 5 guides by impressions

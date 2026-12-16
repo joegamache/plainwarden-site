@@ -25,7 +25,7 @@ def faq_ld(s):
 
 RELATED = {
  'learn': [('../sample-plan.html', 'See a sample plan'), ('../guides/index.html', 'How-to guides'), ('index.html', 'More articles')],
- 'guides': [('../learn/wisp-checklist-small-tax-practice.html', 'WISP checklist for a small tax practice'), ('../learn/do-tax-preparers-need-a-wisp.html', 'Do tax preparers need a written security plan?'), ('../sample-plan.html', 'See a sample plan')],
+ 'guides': [('../learn/wisp-checklist-small-tax-practice.html', 'WISP checklist for a small tax practice'), ('../learn/do-tax-preparers-need-a-wisp.html', 'Do tax preparers need a WISP?'), ('../sample-plan.html', 'See a sample plan')],
 }
 
 for root, _, files in os.walk(OUT):
