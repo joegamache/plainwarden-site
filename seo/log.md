@@ -2,6 +2,20 @@
 
 Newest first. One entry per run: date, Search Console highlights (clicks, impressions, top queries, new pages indexed), what was proposed (PR link), what's next.
 
+## 2026-12-21 — weekly run
+- Search Console: not reachable directly (no browser tools on this scheduled cloud run). Used the snapshot in the project doc "plainwarden-seo-priorities" (read 2026-12-16, data through 2026-12-14; no newer snapshot yet). Numbers relied on: /guides/vendor-security position 6.5, 30 impressions, 0 clicks; /guides/updates-antimalware position 11.8, 10 impressions; /learn/tax-practice-data-breach-first-48-hours position 12.0, 5 impressions. Since launch: 601 impressions, 3 clicks, 31 pages indexed, 10 not.
+- Open PRs: none. Last SEO PR #25 (WISP rework + Pub 4557 article) was merged, so new work went ahead. Not the first run of the month, so no monthly refresh or outreach draft.
+- Technical check (priority a): canonicals and sitemap use clean URLs; the 41 impressions on the old /learn/do-tax-preparers-need-a-wisp.html address look like pre-November leftovers, not a current problem. No indexing detail was available for the 10 unindexed pages.
+- Task: priority queue item 1, titles, descriptions and intros on the three pages nearest page one.
+  - /guides/vendor-security: title tag now "How to check a vendor's security: steps for small firms" (was "Check a vendor's security"); new meta description and lead; "why it matters" now names the three 16 CFR 314.4(f) duties; a short note links to /vendor-security-questionnaire, so the guide stays the how-to and the questionnaire stays the template. H1 unchanged.
+  - /guides/updates-antimalware: title tag now "Software updates and anti-malware for a small tax office"; new meta description and lead; adds the Pub 4557 anti-malware recommendation and the Windows 10 end-of-support example. H1 unchanged.
+  - /learn/tax-practice-data-breach-first-48-hours: new meta description (152 characters, names the Stakeholder Liaison) and a "short version" paragraph that answers the question first; title kept. Updated date 2026-12-21.
+- Technical: guides can now carry their own reviewed date (`GUIDE_UPDATED`), used in the footer and JSON-LD dateModified; set for the two edited guides.
+- Sources checked today: eCFR 16 CFR 314.4(f) and (j); IRS Publication 4557 (Rev. 6-2024); IRS "Data theft information for tax professionals" (last reviewed Nov. 30, 2026); Microsoft "Windows 10 Extended Security Updates" page.
+- Backlog: marked the Pub 4557 article and the WISP rework done (#25).
+- Checks: build OK, check_seo.py PASS (41 pages / 36 sitemap URLs), canonical and JSON-LD present, sitemap entries present, no horizontal scroll at 390px on the three pages and the guides index.
+- Next: queue item 2 (broker wire fraud article) only if the next snapshot still shows broker queries; otherwise "Multi-factor authentication for tax software". First run of January: monthly refresh and outreach draft (IT providers serving CPA firms).
+
 ## 2026-12-16 — owner-requested changes (not a scheduled run)
 - Requested by the owner from the Search Console snapshot in the project doc "plainwarden-seo-priorities" (read 2026-12-16, data through 2026-12-14). This run itself still couldn't open Search Console.
 - Rework: "Do tax preparers need a written security plan?" → "Do tax preparers need a WISP (data security plan)?" New title, description and intro use both terms; new short section explains that WISP, data security plan and information security program are the same document; H2s now say WISP and data security plan. The anchor text in all 15 guides' related links now reads "Do tax preparers need a WISP?". Target query: "data security plan for tax preparers" / "wisp for tax preparers".

@@ -77,6 +77,8 @@ for root, _, files in os.walk(OUT):
                 head = re.sub(r'\s*\|\s*PlainWarden$', '', title)
                 # Article dates come from the META header; guides keep their review date.
                 _am = ARTICLE_META.get(rel[len('learn/'):-len('.html')], {}) if rel.startswith('learn/') else {}
+                if rel.startswith('guides/') and rel[len('guides/'):-len('.html')] in GUIDE_UPDATED:
+                    _am = {'updated': GUIDE_UPDATED[rel[len('guides/'):-len('.html')]][0]}
                 graph.append({'@type': 'Article', 'headline': head, 'description': desc, 'url': url, 'image': OG_IMG,
                               'datePublished': _am.get('published', '2026-10-31'), 'dateModified': _am.get('updated', '2026-10-31'), 'inLanguage': 'en-US',
                               'author': {'@id': BASE + '#org'}, 'publisher': ORG, 'mainEntityOfPage': url})
