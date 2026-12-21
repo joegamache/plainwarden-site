@@ -93,8 +93,8 @@ G.append(('retention-disposal', 'Set retention periods and dispose of records',
  ['16 CFR 314.4(c)(6)', 'IRC §6107(b)', 'NIST SP 800-88']))
 
 G.append(('vendor-security', 'Check a vendor\'s security',
- 'Choose providers that can protect client information, require it in writing, and review them each year.',
- 'Your tax software, email, cloud storage and IT provider hold or can reach your client data. The FTC Safeguards Rule requires firms to select capable providers, require safeguards by contract, and periodically assess them.',
+ 'How a small tax or accounting firm checks a vendor\'s security: what to ask before you sign up, what the contract should say, and a yearly review.',
+ 'Your tax software, email, cloud storage and IT provider hold or can reach your client data, so a weak provider is a weak spot in your own security. The FTC Safeguards Rule tells firms to oversee service providers in three ways: take reasonable steps to select and keep providers that can protect the information, require safeguards in the contract, and periodically assess each provider based on the risk it presents.',
  ['Keep a list of every provider that can access client information (the Vendors page in your portal does this).',
   'Before you sign up, ask how they protect data: encryption, two-step login, breach notification and, for larger providers, a security report such as SOC 2.',
   'Check the contract or terms of service for a commitment to protect your information and tell you about a breach. If it\'s missing, ask for a data protection addendum.',
@@ -117,9 +117,9 @@ G.append(('section-7216', 'Tax return information and client consent',
  ['IRC §7216', 'Treas. Reg. §301.7216-3', 'Rev. Proc. 2013-14']))
 
 G.append(('updates-antimalware', 'Keep computers updated and protected',
- 'Run supported systems with automatic updates and security software, and use non-administrator accounts for everyday work.',
- 'Most malware relies on known, already-fixed weaknesses or on a user account that can install anything. Updates and limited accounts close both doors.',
- ['Replace any computer running an operating system that no longer gets security updates.',
+ 'How a small tax or accounting office keeps computers patched and protected: automatic updates, anti-malware, standard accounts and a monthly check.',
+ 'Most malware relies on known, already-fixed weaknesses or on a user account that can install anything. Updates and limited accounts close both doors. IRS Publication 4557 tells tax professionals to install anti-malware or anti-virus software on all devices and set it to update automatically.',
+ ['Replace any computer running an operating system that no longer gets security updates. For example, Windows 10 reached end of support on October 14, 2025, so a Windows 10 computer needs to be upgraded, replaced or enrolled in Microsoft\'s Extended Security Updates program.',
   'Turn on automatic updates for the operating system, browsers, tax software and other apps.',
   'Use built-in security (Microsoft Defender on Windows, XProtect on Mac) or a business security product, kept on and current.',
   'Give each person a standard (non-administrator) account for daily work. Keep a separate administrator account for installing software.',
@@ -188,7 +188,22 @@ G.append(('ai-tools', 'Use AI tools without exposing client data',
 
 assert len(G) == 15 and len(set(g[0] for g in G)) == 15
 
-def guide_page(fname, title, body, desc):
+# Search titles (the <title> tag) where the on-page heading alone doesn't match how people search.
+GUIDE_SEO_TITLES = {
+    'vendor-security': 'How to check a vendor\'s security: steps for small firms',
+    'updates-antimalware': 'Software updates and anti-malware for a small tax office',
+}
+# Extra HTML after the steps, for a few guides.
+GUIDE_EXTRA = {
+    'vendor-security': '<p>Want a ready-made list of questions to send? The <a href="../vendor-security-questionnaire.html">vendor security questionnaire</a> has plain-English questions and a scoring sheet. This guide covers the steps around it.</p>',
+}
+# Guides reviewed after GUIDES_REVIEWED (ISO date for JSON-LD, text for the footer).
+GUIDE_UPDATED = {
+    'vendor-security': ('2026-12-21', 'December 21, 2026'),
+    'updates-antimalware': ('2026-12-21', 'December 21, 2026'),
+}
+
+def guide_page(fname, title, body, desc, reviewed=None):
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{_h.escape(title)} | PlainWarden</title><meta name="description" content="{_h.escape(desc)}"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -206,7 +221,7 @@ footer{{border-top:1px solid #D5DAD6;padding:24px 16px;font-size:14px;color:#4A5
 <header><div class="wrap"><a class="brand" href="../index.html"><svg width="24" height="28" viewBox="0 0 28 32" aria-hidden="true"><path d="M14 1 L26 6 V15 C26 23 20.5 28.5 14 31 C7.5 28.5 2 23 2 15 V6 Z" fill="none" stroke="#1D5C47" stroke-width="2.4" stroke-linejoin="round"/><path d="M9 16 L12.5 19.5 L19.5 12" fill="none" stroke="#1D5C47" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>PlainWarden</a></div></header>
 <main><div class="wrap">
 {body}
-<p class="muted">General guidance for small tax and accounting firms, last reviewed {GUIDES_REVIEWED}. It is not legal advice and does not certify compliance. Product menus change; check your provider's help pages for exact steps.</p>
+<p class="muted">General guidance for small tax and accounting firms, last reviewed {reviewed or GUIDES_REVIEWED}. It is not legal advice and does not certify compliance. Product menus change; check your provider's help pages for exact steps.</p>
 </div></main>
 <footer><div class="wrap"><a href="../index.html">Home</a><a href="index.html">Guides</a><a href="../terms.html">Terms</a><a href="../privacy.html">Privacy</a><a href="../partners.html">Partners</a><a href="../kits.html">Security kits</a><a href="mailto:support@plainwarden.com">support@plainwarden.com</a></div></footer>
 </body></html>'''
@@ -214,10 +229,10 @@ footer{{border-top:1px solid #D5DAD6;padding:24px 16px;font-size:14px;color:#4A5
 
 for slug, title, summary, why, steps, done, refs in G:
     body = (f'<p class="crumb"><a href="index.html">How-to guides</a></p><h1>{_h.escape(title)}</h1><p class="lead">{_h.escape(summary)}</p>'
-            f'<h2>Why it matters</h2><p>{_h.escape(why)}</p><h2>Steps</h2>{_ol(steps)}'
+            f'<h2>Why it matters</h2><p>{_h.escape(why)}</p><h2>Steps</h2>{_ol(steps)}{GUIDE_EXTRA.get(slug, "")}'
             f'<div class="box done"><h2 style="margin-top:12px">You\'re done when</h2>{_ul([_h.escape(d) for d in done])}</div>'
             f'<p class="refs"><b>References:</b> {_h.escape("; ".join(refs))}</p>')
-    guide_page(slug + '.html', title, body, summary)
+    guide_page(slug + '.html', GUIDE_SEO_TITLES.get(slug, title), body, summary, GUIDE_UPDATED.get(slug, (None, None))[1])
 
 idx = ('<h1>How-to guides</h1><p class="lead">Short, practical steps for the safeguards small tax and accounting firms most often need to put in place.</p><div class="box"><ul>'
        + ''.join(f'<li><a href="{s}.html"><b>{_h.escape(t)}</b></a><br><span class="muted">{_h.escape(sm)}</span></li>' for s, t, sm, *_ in G) + '</ul></div>')

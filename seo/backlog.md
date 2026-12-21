@@ -15,21 +15,22 @@ Pick the highest item not yet done. Mark items `[x]` with the PR link when merge
 - [ ] Record retention for tax preparers: how long to keep returns, workpapers and Form 8879
 - [ ] Using AI tools in a tax practice without exposing client data
 - [ ] FTC Safeguards Rule: the fewer-than-5,000-consumers exemption explained
-- [ ] IRS Publication 4557 explained, and how it differs from 5708. Evidence: three 4557 queries, 20 impressions at positions 79–86, no page covered it (Search Console snapshot 2026-12-16). (PR open 2026-12-16)
+- [x] IRS Publication 4557 explained, and how it differs from 5708. Evidence: three 4557 queries, 20 impressions at positions 79–86, no page covered it (Search Console snapshot 2026-12-16). (#25)
 - [ ] Broker wire fraud policy: what a small brokerage's written policy should include, linking to /real-estate-cybersecurity-policy. Do only if a newer snapshot still shows broker queries (Dec 14: "wire fraud" broker, 5 impressions, position 9.4). Owner request 2026-12-16.
 
 ## Existing pages to rework
-- [ ] "Do tax preparers need a WISP?": add "WISP" and "data security plan" to title, H1 and intro. Evidence: most-shown page (255 impressions) at position ~73; top query "data security plan for tax preparers" (54 impressions, position 82). (PR open 2026-12-16)
+- [x] "Do tax preparers need a WISP?": add "WISP" and "data security plan" to title, H1 and intro. Evidence: most-shown page (255 impressions) at position ~73; top query "data security plan for tax preparers" (54 impressions, position 82). (#25)
 
 ## Guides (`/guides/`) to deepen
 - [ ] Add "common mistakes" sections to the top 5 guides by impressions
+- [ ] Titles, descriptions and intros for pages near page one: /guides/vendor-security (position 6.5, 30 impressions, 0 clicks), /guides/updates-antimalware (11.8), /learn/tax-practice-data-breach-first-48-hours (12.0). Evidence: Search Console snapshot 2026-12-16. (PR open 2026-12-21)
 - [ ] Add product-neutral screenshots or step tables where search queries show demand
 
 ## Technical / site
 - [ ] Free "WISP readiness check" (5-minute self-assessment, scores the firm, links to start a plan) — propose design to the owner first. Note: the owner shipped a free email/website security check (/security-check, #16, #17); a WISP self-assessment would be separate.
 - [ ] Glossary page (WISP, Qualified Individual, PTIN, EFIN, GLBA, Safeguards Rule, §7216)
 - [x] FTC Safeguards article: add that §314.6 excepts only the written part of the risk assessment, so firms under 5,000 consumers still assess risks under §314.4(b). Evidence: 16 CFR 314.4(b), 314.6; already clarified in "Do tax preparers need a WISP?" (2026-11-02). (Done in the 2026-12-07 monthly refresh, #18)
-- [ ] Guides: JSON-LD `dateModified` is still fixed at 2026-10-31. Give guides a real reviewed date when one is next refreshed. Evidence: `build/seo.py`.
+- [ ] Guides: JSON-LD `dateModified` is still fixed at 2026-10-31. Give guides a real reviewed date when one is next refreshed. Evidence: `build/seo.py`. Partly done 2026-12-21: `GUIDE_UPDATED` in `build/guides.py` now sets the date for vendor-security and updates-antimalware; add other guides there when they are reviewed.
 
 ## Outreach (drafts only; the owner sends)
 - [ ] Pitch: guest article for a state NATP/NAEA chapter newsletter (drafted 2026-11-02: `seo/outreach/2026-11-chapter-newsletter-guest-article.md`; owner to send)
