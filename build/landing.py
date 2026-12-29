@@ -7,7 +7,7 @@ start_body = (
   '<h1>Your written security plan, built from your answers</h1>'
   '<p class="lead">Answer about 20 minutes of plain-English questions. Get an editable Word plan, a PDF and a ranked list of what to fix first, by email within minutes. <b>$89</b>, no subscription required.</p>'
   '<p><a class="cta" href="' + _F + '?plan=plan">Build my plan, $89</a><a class="cta sec" href="sample-plan.html">See a sample plan first</a></p>'
-  '<p class="muted">14-day money-back guarantee. We never ask for your clients\' information. PTINs for 2027 must be renewed by December 31.</p>'
+  '<p class="muted">14-day money-back guarantee. We never ask for your clients\' information. Current PTINs expire December 31, 2026; renew for 2027 before you prepare returns in the new year.</p>'
   '<h2>What you get</h2><div class="grid">'
   '<div class="card"><h3>A plan that describes your office</h3><p>Built from your answers about your software, devices, storage, staff and vendors. It follows the structure of IRS Publication 5708.</p></div>'
   '<div class="card"><h3>Honest status</h3><p>What you reported as in place is marked that way. Gaps say so plainly, with a priority and a target date. Nothing is checked for you.</p></div>'
