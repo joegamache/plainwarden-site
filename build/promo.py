@@ -6,13 +6,13 @@
 def _promo_bar(prefix, place):
     return ('<div class="pw-promo" style="background:#1D5C47;color:#fff;font-family:\'Public Sans\',system-ui,-apple-system,\'Segoe UI\',sans-serif;'
             'font-size:15px;line-height:1.4;text-align:center;padding:9px 16px">'
-            '<a href="' + prefix + 'security-check.html?from=' + place + '" style="color:#fff;text-decoration:none">'
+            '<a href="' + prefix + 'security-check?from=' + place + '" style="color:#fff;text-decoration:none">'
             '<b>New:</b> free email and website security check for tax firms. '
             '<span style="text-decoration:underline;text-underline-offset:3px;white-space:nowrap">Run it free &rarr;</span></a></div>')
 _PROMO_BOX = ('<aside class="pw-check-box" style="background:#fff;border:1px solid #D5DAD6;border-left:4px solid #1D5C47;border-radius:6px;padding:14px 18px;margin:24px 0">'
               '<p style="margin:0 0 6px;font-weight:700">Could someone send fake invoices from your firm\'s email?</p>'
               '<p style="margin:0 0 10px;font-size:15px">Our free security check looks at your email spoofing protection and website encryption from the outside, and emails you plain-English fixes in a few minutes.</p>'
-              '<a href="../security-check.html?from=article" style="display:inline-block;background:#1D5C47;color:#fff;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:6px">Run the free check</a></aside>')
+              '<a href="../security-check?from=article" style="display:inline-block;background:#1D5C47;color:#fff;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:6px">Run the free check</a></aside>')
 def _promo(path, prefix, place, box=False):
     s = open(path).read()
     if 'pw-promo' in s or '<body>' not in s:
