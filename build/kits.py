@@ -53,16 +53,17 @@ def _agg(lo, hi, url):
 
 # ---------- Ransomware tabletop exercise ----------
 RF = 'https://payhip.com/b/4KtP8'
-_kit_page('ransomware-tabletop-exercise.html', 'Ransomware Tabletop Exercise for Small Businesses',
-  'A ready-to-run ransomware tabletop exercise for offices of 5 to 50 people: 90-minute facilitator script, printable inject cards and an after-action report. From $39.',
-  '<h1>Ransomware tabletop exercise for small businesses</h1>'
-  '<p class="lead">Ransomware Friday is a ready-to-run, 90-minute tabletop exercise for offices of 5 to 50 people. Your team talks through a realistic attack and finds the gaps in your response while it is still a drill. No technical skills needed to run it.</p>'
+_kit_page('ransomware-tabletop-exercise.html', 'Ransomware Tabletop Exercise Template for Small Businesses',
+  'Ransomware tabletop exercise template with an example scenario for offices of 5 to 50: facilitator script, inject cards, after-action report. From $39.',
+  '<h1>Ransomware tabletop exercise template for small businesses</h1>'
+  '<p class="lead">Ransomware Friday is a ready-to-run ransomware tabletop exercise template for offices of 5 to 50 people: a complete example scenario, a 90-minute facilitator script and printable inject cards. Your team talks through a realistic attack and finds the gaps in your response while it is still a drill. No technical skills needed to run it.</p>'
   '<img class="shot" src="kit-ransomware-friday.jpg" alt="Cover of the Ransomware Friday tabletop exercise kit, showing two of its inject cards" width="1200" height="900">'
   + _cta(RF) +
   '<h2>What is a ransomware tabletop exercise?</h2>'
   '<p>A tabletop exercise is a guided discussion. A facilitator presents a security incident one development at a time, and the people who would really handle it say what they would do next. Nobody touches a keyboard. The point is to discover, in a calm room, the questions nobody has answered yet: who decides whether to shut systems down, where the backups really are, who calls the insurer, and what you tell clients.</p>'
   '<p>Large companies hire consultants to run these. Small offices rarely do, which is why we built a kit an office manager or owner can run alone.</p>'
-  '<h2>The scenario</h2>'
+  '<p>New to tabletop exercises? Our free guide shows how to <a href="guides/tabletop.html">walk through your breach checklist</a> with your own plan. The kit adds a ready-made scenario and the materials to run it.</p>'
+  '<h2>The example scenario: ransomware late on a Friday</h2>'
   '<p>It starts late on a Friday: files with odd names on the shared drive, then a ransom note. As the exercise moves on, your team learns the backups aren\'t what everyone assumed, the attackers threaten to publish client data, and Monday morning arrives with clients calling. Nine inject cards move the story forward, so the facilitator never has to improvise.</p>'
   '<h2>What\'s included</h2><ul>'
   '<li>Facilitator script with six timed modules, read-aloud text and discussion questions</li>'
@@ -94,14 +95,23 @@ _kit_page('ransomware-tabletop-exercise.html', 'Ransomware Tabletop Exercise for
 
 # ---------- Vendor security questionnaire ----------
 VQ = 'https://payhip.com/b/K3Xy2'
-_kit_page('vendor-security-questionnaire.html', 'Vendor Security Questionnaire Template for Small Businesses',
-  'A vendor security questionnaire built for small offices: 25 plain-English questions, an Excel scoring sheet with red flags, a vendor tracker and a tiering guide. From $49.',
+_kit_page('vendor-security-questionnaire.html', 'Vendor Security Questionnaire Template with Scoring Sheet',
+  'Vendor security questionnaire template: 25 plain-English questions to send vendors, an Excel scoring sheet, a tracker and a tiering guide. From $49.',
   '<h1>Vendor security questionnaire template for small businesses</h1>'
-  '<p class="lead">Find out whether the companies that hold your clients\' data take security seriously, in about an hour per vendor. Written for offices of 5 to 100 people with no security staff.</p>'
+  '<p class="lead">A ready-to-use vendor security questionnaire template: 25 plain-English security questions to send to the vendors that hold your clients\' data, and an Excel sheet that scores their answers. Plan on about an hour per vendor. Written for offices of 5 to 100 people with no security staff.</p>'
   '<img class="shot" src="kit-vendor-questionnaire.jpg" alt="Cover of the Vendor Security Questionnaire Kit" width="1200" height="900">'
   + _cta(VQ) +
   '<h2>Why small offices need one</h2>'
   '<p>Your practice software, cloud storage, payroll service and IT provider all hold or can reach client information. If one of them is breached, your clients still expect answers from you. Most vendor questionnaires online are built for enterprise risk teams, run to hundreds of questions, and go unanswered by small vendors. This one is short enough that vendors fill it in, and the scoring tells you what the answers mean.</p>'
+  '<h2>What the questionnaire asks vendors</h2>'
+  '<p>The 25 questions are grouped in six sections, with the critical ones marked:</p><ol>'
+  '<li>The vendor\'s security program</li>'
+  '<li>Access to your data</li>'
+  '<li>How your data is protected</li>'
+  '<li>Subcontractors</li>'
+  '<li>Systems and staff</li>'
+  '<li>Incidents</li></ol>'
+  '<p>Want the steps around the questionnaire, such as what to check before you sign up and what the contract should say? See our free guide on <a href="guides/vendor-security.html">how to check a vendor\'s security</a>.</p>'
   '<h2>What\'s included</h2><ul>'
   '<li><b>Vendor tiering guide:</b> decide which vendors need the full questionnaire and which need none</li>'
   '<li><b>Questionnaire (Word):</b> 25 plain-English questions in 6 sections, ready to send. Critical questions are marked.</li>'

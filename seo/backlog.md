@@ -23,7 +23,8 @@ Pick the highest item not yet done. Mark items `[x]` with the PR link when merge
 
 ## Guides (`/guides/`) to deepen
 - [ ] Add "common mistakes" sections to the top 5 guides by impressions
-- [ ] Titles, descriptions and intros for pages near page one: /guides/vendor-security (position 6.5, 30 impressions, 0 clicks), /guides/updates-antimalware (11.8), /learn/tax-practice-data-breach-first-48-hours (12.0). Evidence: Search Console snapshot 2026-12-16. (PR open 2026-12-21)
+- [x] Titles, descriptions and intros for pages near page one: /guides/vendor-security (position 6.5, 30 impressions, 0 clicks), /guides/updates-antimalware (11.8), /learn/tax-practice-data-breach-first-48-hours (12.0). Evidence: Search Console snapshot 2026-12-16. (#27)
+- [ ] Kit pages: titles, descriptions and intros matched to "template" and "questionnaire" searches on /vendor-security-questionnaire (187 impressions, position 55) and /ransomware-tabletop-exercise (61 impressions, position 38). Evidence: Search Console snapshot 2026-12-23. (PR open 2026-12-28)
 - [ ] Add product-neutral screenshots or step tables where search queries show demand
 
 ## Technical / site
